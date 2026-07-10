@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir)",
+      "Bash(npm run *)",
+      "Bash(dir \"e:\\\\akili-react \\(1\\)\\\\akili-react\\\\src\" /s /b)"
+    ]
+  }
+}
